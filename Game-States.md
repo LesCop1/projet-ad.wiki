@@ -7,7 +7,7 @@ At launch, the first state to be initialized is the `MainMenuState`; other state
 # State Engine
 The state engine can be accessed at any location in the project using 
 ```java
-Game.instance().getStateEngine()
+Game.instance().getStateEngine();
 ```
 
 ## Adding a state
@@ -88,7 +88,7 @@ public void initGui() {
 
 ## When should I instantiate my new state ?
 Your state should be instantiated when you wish to enter it.
-For example, when clicking a button, the transition would be made by using the given code in [adding a state](#adding-a-state)
+For example, when clicking a button, the transition would be made by using the given code in [adding a state](#adding-a-state) :
 ```java
 GuiElement button = new Button(buttonId, buttonPosX, buttonPosY, buttonWidth, buttonHeight, "Button")
         .setClickHandler(e -> {
