@@ -56,7 +56,7 @@ Of course, don't forget to implement abstract methods from `State` : `State#onEn
 
 You can add as many constructor parameters as you want.
 
-##Creating screen states
+## Creating screen states
 A `ScreenState` implementation is pretty much the same as `State`, except that you must implement an additional method `ScreenState#initGui()`.
 This method will be called every time the GUI needs to be rebuilt, for instance, when the state is first initialized, or when the screen changes size. For every GUI element contained in the state, there must be a corresponding `ScreenState#addGuiElement()` for it to be updated (and therefore clickable), and rendered.
 
