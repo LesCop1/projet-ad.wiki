@@ -86,7 +86,7 @@ public void initGui() {
 }
 ```
 
-#When should I instantiate my new state ?
+# When should I instantiate my new state ?
 Your state should be instantiated when you wish to enter it.
 For example, when clicking a button, the transition would be made by using the given code in [adding a state](#adding-a-state)
 ```java
