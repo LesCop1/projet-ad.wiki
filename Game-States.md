@@ -86,6 +86,7 @@ public void initGui() {
 }
 ```
 
+### Change ScreenState background
 If you would like to have a custom background, you can set the background like so :
 ```java
 @Override
