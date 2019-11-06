@@ -86,6 +86,16 @@ public void initGui() {
 }
 ```
 
+If you would like to have a custom background, you can set the background like so :
+```java
+@Override
+public void initGui() {
+   setBackgroundTexture(new ResourceHandle<Texture>("myTexture.png"));
+
+   ...add Gui elements...
+}
+```
+
 ## When should I instantiate my new state ?
 Your state should be instantiated when you wish to enter it.
 For example, when clicking a button, the transition would be made by using the given code in [adding a state](#adding-a-state) :
