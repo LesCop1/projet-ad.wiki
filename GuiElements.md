@@ -1,7 +1,7 @@
 # Menu
-1. Introduction
-2. GuiElements
-3. Request
+1. [Introduction](https://github.com/LesCop1/projet-ad/wiki/GuiElements#introduction)
+2. [GuiElements](https://github.com/LesCop1/projet-ad/wiki/GuiElements#guielements)
+3. [Request](https://github.com/LesCop1/projet-ad/wiki/GuiElements#request)
 
 # Introduction
 A GuiElement it's what you see on your screen. Every `State` has some GuiElements.
@@ -15,12 +15,12 @@ Before showing you how which one are availables and how to use them, you need to
 * A color is represented by a Vec4 where parameters are `new Vec4(r, g, b, a)`. `a` stand for alpha.
 
 Here's the GuiElements availables how to use it : 
-* Button
-* CircleButton
-* Image
-* CircleImage
-* Text
-* Line
+* [Button](https://github.com/LesCop1/projet-ad/wiki/GuiElements#button)
+* [CircleButton](https://github.com/LesCop1/projet-ad/wiki/GuiElements#circlebutton)
+* [Image](https://github.com/LesCop1/projet-ad/wiki/GuiElements#image)
+* [CircleImage](https://github.com/LesCop1/projet-ad/wiki/GuiElements#circleimage)
+* [Text](https://github.com/LesCop1/projet-ad/wiki/GuiElements#text)
+* [Line](https://github.com/LesCop1/projet-ad/wiki/GuiElements#line)
 * More to come..
 
 # GuiElements
